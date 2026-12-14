@@ -13,3 +13,4 @@
 - Toolchain pin: Rust 1.85 (edition2024 deps).
 - feat: LICENSE (pass 1) (13 hours 8 minutes ago)
 - docs: CONTRIBUTING (12 hours 4 minutes ago)
+- refactor: Cargo (pass 3) (11 hours 2 minutes ago)
