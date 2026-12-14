@@ -11,3 +11,4 @@
 - SIMD-0G01, SIMD-0G02, SIMD-0G03 drafts.
 - CI: fmt, clippy, workspace tests.
 - Toolchain pin: Rust 1.85 (edition2024 deps).
+- feat: LICENSE (pass 1) (13 hours 8 minutes ago)
