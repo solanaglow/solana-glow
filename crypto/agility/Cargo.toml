@@ -1,0 +1,11 @@
+[package]
+name = "glow-agility"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Solana Glow cryptographic agility: SchemeId bitmap and cluster config."
+
+[dependencies]
+borsh.workspace = true
+serde.workspace = true
+thiserror.workspace = true

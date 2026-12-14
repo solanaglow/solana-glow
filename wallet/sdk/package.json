@@ -1,0 +1,13 @@
+{
+  "name": "@solanaglow/sdk",
+  "version": "0.1.0",
+  "description": "TypeScript SDK for Solana Glow — registry addresses, scheme ids, treasury.",
+  "license": "Apache-2.0",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist", "src"],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "node --test dist/index.test.js"
+  }
+}

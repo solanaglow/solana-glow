@@ -1,0 +1,17 @@
+[package]
+name = "glow-sdk"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Rust SDK for Glow Key Registry clients and Quantumglow operators."
+
+[dependencies]
+borsh.workspace = true
+ed25519-dalek.workspace = true
+glow-agility = { path = "../../crypto/agility" }
+glow-falcon = { path = "../../crypto/falcon" }
+glow-key-registry = { path = "../../programs/glow-key-registry" }
+glow-mldsa = { path = "../../crypto/mldsa" }
+hex.workspace = true
+quantumglow = { path = "../../consensus/quantumglow" }
+thiserror.workspace = true

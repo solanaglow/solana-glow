@@ -1,0 +1,15 @@
+[package]
+name = "glow-benches"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[[bench]]
+name = "sig_verify"
+harness = false
+
+[dependencies]
+glow-ax = { path = "../../crypto/ax" }
+glow-falcon = { path = "../../crypto/falcon" }
+criterion.workspace = true

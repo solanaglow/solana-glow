@@ -1,0 +1,14 @@
+# Solana Glow — review paths
+# https://github.com/solanaglow/solana-glow
+
+*                                 @bw-solana
+
+/programs/                        @samkim-crypto @bw-solana
+/crypto/                          @samkim-crypto @bw-solana
+/consensus/                       @qkniep @bw-solana
+/wallet/                          @mertimus @bw-solana
+/intelligence/                    @mertimus @bw-solana
+/simds/                           @jacobcreech
+/docs/                            @jacobcreech @bw-solana
+/clients/                         @qkniep @bw-solana
+/.github/                         @bw-solana @jacobcreech

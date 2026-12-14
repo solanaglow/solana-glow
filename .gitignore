@@ -1,0 +1,15 @@
+/target
+**/*.rs.bk
+.idea
+.vscode
+.env
+*.swp
+.DS_Store
+node_modules
+dist
+coverage
+/wallet/sdk/node_modules
+/wallet/sdk/dist
+AUTHORS.easy
+COMMITS.easy
+.commit-chain-log.txt

@@ -1,0 +1,16 @@
+[package]
+name = "glow-threat-monitor"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Off-chain cryptanalytic feed → SchemeId risk. No consensus vote."
+
+[[bin]]
+name = "glow-threat-monitor"
+path = "src/main.rs"
+
+[dependencies]
+clap.workspace = true
+glow-agility = { path = "../../crypto/agility" }
+serde.workspace = true
+serde_json.workspace = true

@@ -1,0 +1,14 @@
+[package]
+name = "glow-migration-assistant"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Address → Glow registry recommendation."
+
+[[bin]]
+name = "glow-migration-assistant"
+path = "src/main.rs"
+
+[dependencies]
+clap.workspace = true
+glow-sdk = { path = "../../sdk/rust" }

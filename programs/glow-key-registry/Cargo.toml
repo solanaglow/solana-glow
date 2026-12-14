@@ -1,0 +1,15 @@
+[package]
+name = "glow-key-registry"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Glow Key Registry: bind Falcon-512 / ML-DSA-44 recovery keys to Ed25519 addresses."
+
+[dependencies]
+borsh.workspace = true
+ed25519-dalek.workspace = true
+glow-agility = { path = "../../crypto/agility" }
+glow-falcon = { path = "../../crypto/falcon" }
+glow-mldsa = { path = "../../crypto/mldsa" }
+sha2.workspace = true
+thiserror.workspace = true

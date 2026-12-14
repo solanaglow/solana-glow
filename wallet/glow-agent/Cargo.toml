@@ -1,0 +1,18 @@
+[package]
+name = "glow-agent"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Policy-bound Glow Wallet agent for unattended PQ registration."
+
+[[bin]]
+name = "glow-agent"
+path = "src/main.rs"
+
+[dependencies]
+anyhow.workspace = true
+clap.workspace = true
+glow-falcon = { path = "../../crypto/falcon" }
+glow-sdk = { path = "../../sdk/rust" }
+serde.workspace = true
+serde_json.workspace = true

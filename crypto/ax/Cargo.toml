@@ -1,0 +1,17 @@
+[package]
+name = "glow-ax"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Ax: Keccak-256 Winternitz OTS and XMSS for Quantumglow (checksummed, not 0.1.x)."
+
+[dependencies]
+sha2.workspace = true
+tiny-keccak.workspace = true
+thiserror.workspace = true
+serde.workspace = true
+zeroize.workspace = true
+hkdf.workspace = true
+
+[dev-dependencies]
+hex.workspace = true
